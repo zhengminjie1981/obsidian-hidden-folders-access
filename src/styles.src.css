@@ -4,7 +4,84 @@
    SUPPORT & UI SECTIONS
    ======================================== */
 
-/* Support section */
 .support-header-margin {
     @apply mb-5;
+}
+
+/* ========================================
+   HIDDEN FOLDER TREE
+   ======================================== */
+
+.hfa-tree {
+    margin: 8px 0;
+}
+
+.hfa-tree > p {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}
+
+.hfa-tree-node {
+    /* Each tree node */
+}
+
+.hfa-tree-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 0;
+}
+
+.hfa-expand-btn {
+    cursor: pointer;
+    width: 16px;
+    min-width: 16px;
+    text-align: center;
+    font-size: 10px;
+    color: var(--text-faint);
+    user-select: none;
+    transition: color 0.15s;
+}
+
+.hfa-expand-btn:hover {
+    color: var(--text-normal);
+}
+
+.hfa-tree-row input[type='checkbox'] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.hfa-tree-row input[type='checkbox']:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Hidden folder name (toggleable) */
+.hfa-folder-name {
+    font-size: 13px;
+}
+
+/* Non-hidden directory container name (expand-only) */
+.hfa-dir-name {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.hfa-auto-badge {
+    font-size: 10px;
+    padding: 0 4px;
+    border-radius: 3px;
+    color: var(--text-on-accent);
+    background-color: var(--interactive-accent);
+    opacity: 0.7;
+}
+
+.hfa-no-children {
+    font-size: 11px;
+    color: var(--text-faint);
+    font-style: italic;
+    padding: 2px 0 2px 22px;
 }
